@@ -15,3 +15,6 @@ The app has the ability to type in foods and track calories.  when a food is typ
 
 ## AI fitness planning
 We use AI to determine exercises that would fit the user.  This AI takes in information gathered from the on boarding page and picks some exercises that would fit the users needs.
+
+## Meal Planning
+This feature allows users to type in and record meals that they plan to eat in a day.
