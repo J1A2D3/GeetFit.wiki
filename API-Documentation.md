@@ -2,3 +2,40 @@ Purpose: Document the Web APIs and your own cloud functions used by the app, inc
 API Endpoints: List of API endpoints with descriptions of their purpose.
 Request and Response Formats: Details of the expected request and response formats, including headers, parameters, and body content. If JSON is used, then provide the JSON schema.
 Authentication: Description of any authentication mechanisms used (e.g. API keys and how they are managed).
+
+# API Documentation
+## Calorie Ninja
+Calorie Ninja is the API we went with for our calorie counting feature.  This API intakes one or multiple foods and returns a Json with all of the nutrition data on said food. the schema for a multi food Json is as follows:
+``` {
+  "items": [
+    {
+      "sugar_g": 13.3,
+      "fiber_g": 4,
+      "serving_size_g": 283.495,
+      "sodium_mg": 8,
+      "name": "onion",
+      "potassium_mg": 99,
+      "fat_saturated_g": 0.1,
+      "fat_total_g": 0.5,
+      "calories": 126.7,
+      "cholesterol_mg": 0,
+      "protein_g": 3.9,
+      "carbohydrates_total_g": 28.6
+    },
+    {
+      "sugar_g": 2.6,
+      "fiber_g": 1.2,
+      "serving_size_g": 100,
+      "sodium_mg": 4,
+      "name": "tomato",
+      "potassium_mg": 23,
+      "fat_saturated_g": 0,
+      "fat_total_g": 0.2,
+      "calories": 18.2,
+      "cholesterol_mg": 0,
+      "protein_g": 0.9,
+      "carbohydrates_total_g": 3.9
+    }
+  ]
+}
+```
