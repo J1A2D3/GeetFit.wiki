@@ -5,7 +5,7 @@ Authentication: Description of any authentication mechanisms used (e.g. API keys
 
 # API Documentation
 ## Calorie Ninja
-Calorie Ninja is the API we went with for our calorie counting feature.  This API intakes one or multiple foods and returns a Json with all of the nutrition data on said food. To access the API the entry point is ``` https://api.calorieninjas.com/v1/nutrition ``` and it uses a parameter ``` query=[food_item]```. the schema for a multi food Json is as follows:
+Calorie Ninja is the API we went with for our calorie counting feature.  This API intakes one or multiple foods and returns a Json with all of the nutrition data on said food. To access the API the entry point is ``` https://api.calorieninjas.com/v1/nutrition ``` and it uses a parameter ```query=[food_item]```. the schema for a multi food Json is as follows:
 ``` {
   "items": [
     {
