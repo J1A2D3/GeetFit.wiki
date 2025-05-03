@@ -41,4 +41,14 @@ Calorie Ninja is the API we went with for our calorie counting feature.  This AP
 ```
 
 ## ZenQuotes
-# needs to be done
+The zen quotes API is used on the daily goals screen of our app.  This API requires no key and uses the following call: ```https://zenquotes.io/api/random```.  The response of the API call is a Json formatted as such:
+```
+[
+  {
+    "q": "",
+    "a": "",
+    "h": ""
+  }
+]
+```
+q being the quote (string), a being the author (string) and h being a formatted version of the quote (string).
