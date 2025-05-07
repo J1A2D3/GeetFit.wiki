@@ -8,3 +8,13 @@ Backend Services
     A/B Testing. Describe any A/B tests you have set up including what is being tested and the metrics used to evaluate.
     Remote Configuration. If Remote Configuration is used with your app, then describe the configurations controlled by it and the typical instances in which a component would be updated.
     List and describe any other services you used (e.g. Firebase messaging)
+
+# Backend Services
+## Authentication
+users can login using email verification provided by firebase
+
+## metrics
+metrics and analytics are collected through firebase and flutterflow.  metrics related to activity are tracked with firebase while NPS score is collected through flutterflow.
+
+## A/B testing
+A/B testing is used to see which icon users prefer.  While this test is active activity related metrics are captured along with NPS score.
